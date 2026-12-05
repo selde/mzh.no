@@ -33,6 +33,26 @@ Vil du se endringer før de går ut, push til en egen gren. Cloudflare lager da 
 - Mappe som publiseres: `out`
 - Produksjonsgren: `main`
 
+## Foreslå endringer
+
+Alle kan foreslå endringer på mzh.no, for eksempel et regionalt nett som mangler, en død lenke eller en skrivefeil.
+
+**Enklest:** Si fra i [Discord](https://discord.gg/yKq3z8vMJk) eller i Facebook-gruppen [Meshcore Norway](https://www.facebook.com/groups/meshcorenorway).
+
+**Med GitHub:**
+
+1. Trykk **Fork** øverst på siden for å lage din egen kopi av repoet.
+2. Gjør endringen i filen. Enkle tekstendringer kan gjøres rett i nettleseren med blyant-ikonet.
+3. Send en **pull request** tilbake hit, med en kort beskrivelse av hva du har endret og hvorfor.
+
+Endringen går ut på mzh.no når den er godkjent og flettet inn i `main`.
+
+Noen tips:
+
+- Innholdet på hver side ligger i `sider/`. Det er bare det som står inne i `<main>` som brukes. Header, meny og footer legges på av `build.py`.
+- Nye nett legges til som et kort i `sider/mc868/index.html`, under «Regionale nett» eller «Stamnettsprosjekter». Kopier et eksisterende kort.
+- Test gjerne med `python3 build.py` og åpne filene i `out/` før du sender inn.
+
 ## Flyere og delingsbilde
 
 Endrer du `flyere/*.html` eller `delingsbilde/og.html`, kjør `python3 lag-bilder.py` og så `python3 build.py`. Det krever Playwright (se toppen av `lag-bilder.py`).
