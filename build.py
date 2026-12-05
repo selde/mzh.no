@@ -149,6 +149,7 @@ shutil.copy(os.path.join(ROOT,'favicon.svg'),f'{OUT}/favicon.svg')
 shutil.copy(os.path.join(ROOT,'delingsbilde','og.png'),f'{OUT}/og.png')
 shutil.copy(os.path.join(ROOT,'flyere','grunneier-flyer.pdf'),f'{OUT}/grunneier-flyer.pdf')
 shutil.copy(os.path.join(ROOT,'flyere','kommune-flyer.pdf'),f'{OUT}/kommune-flyer.pdf')
+shutil.copy(os.path.join(ROOT,'flyere','repeater-merking.pdf'),f'{OUT}/repeater-merking.pdf')
 page('/404/','Fant ikke siden – mzh.no','Siden finnes ikke, eller har flyttet.','Fant ikke siden','red','''  <div class="kicker">404</div>
   <h1>Fant ikke siden</h1>
   <p class="lead">Siden finnes ikke, eller har flyttet.</p>

@@ -1,0 +1,49 @@
+<!DOCTYPE html><html lang="nb"><head><meta charset="utf-8"><title>Merking av MeshCore-repeater</title><style>
+@font-face{font-family:SG;src:url(sg700.woff2);font-weight:700}
+@font-face{font-family:JB;src:url(jb400.woff2);font-weight:400}
+@font-face{font-family:JB;src:url(jb600.woff2);font-weight:600}
+@font-face{font-family:IN;src:url(i400.woff2);font-weight:400}
+@font-face{font-family:IN;src:url(i600.woff2);font-weight:600}
+@page{size:A4;margin:0}
+*{box-sizing:border-box}
+body{margin:0;font-family:IN,sans-serif;color:#0B1A1D;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.sheet{width:210mm;height:297mm;display:grid;grid-template-columns:105mm 105mm;grid-template-rows:148.5mm 148.5mm;background:#fff}
+.cell{padding:5mm;border:0.2mm dashed #CFDDDA}
+.l{height:100%;border:1.2mm solid #B91C1C;border-radius:4mm;padding:5mm 5.5mm 4.5mm;display:flex;flex-direction:column}
+.top{display:flex;align-items:center;gap:2.5mm}
+.top svg{flex:none}
+h1{font-family:SG;font-weight:700;font-size:19pt;line-height:1;margin:0;letter-spacing:-.01em}
+.freq{font-family:JB;font-weight:600;font-size:8.5pt;color:#B91C1C;margin:2.2mm 0 3mm}
+p{font-size:8.6pt;line-height:1.38;margin:0 0 2.4mm;color:#2A3A37}
+.warn{font-weight:600;color:#0B1A1D;background:#FDECEC;border-left:1mm solid #B91C1C;padding:1.6mm 2.2mm;margin:0 0 3.4mm;font-size:8.6pt}
+.f{display:flex;align-items:flex-end;gap:2mm;margin-bottom:3.1mm}
+.f span{font-family:JB;font-size:7pt;color:#4A5D5A;white-space:nowrap;width:22mm;flex:none}
+.f i{flex:1;border-bottom:0.25mm solid #0B1A1D;height:5mm}
+.bot{margin-top:auto;display:flex;align-items:center;gap:3mm;border-top:0.25mm solid #CFDDDA;padding-top:2.6mm}
+.bot img{width:15mm;height:15mm;flex:none}
+.bot b{display:block;font-family:JB;font-weight:600;font-size:8.5pt}
+.bot small{display:block;font-size:7pt;color:#4A5D5A;line-height:1.35;margin-top:.6mm}
+</style></head><body>
+<div class="sheet">
+<!--LABEL-->
+</div>
+<template id="t"><div class="cell"><div class="l">
+  <div class="top"><svg width="26" height="26" viewBox="2 3 28 26"><path d="M6.5 7 L14 13 L16.5 25 L25.5 17.5" fill="none" stroke="#B91C1C" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/><g fill="#B91C1C"><circle cx="6.5" cy="7" r="3.1"/><circle cx="14" cy="13" r="3.1"/><circle cx="16.5" cy="25" r="3.1"/><circle cx="25.5" cy="17.5" r="3.1"/></g></svg><h1>MeshCore repeater</h1></div>
+  <div class="freq">869,618 MHz · EU/UK Narrow</div>
+  <p>Et radiorelé i et frivillig nett for tekstmeldinger, som også virker når mobilnettet er nede. Den sender sjelden og med lav effekt, lisensfritt etter fribruksforskriften.</p>
+  <div class="warn">Ikke flytt eller åpne boksen. Ta heller kontakt.</div>
+  <div class="f"><span>Nodenavn</span><i></i></div>
+  <div class="f"><span>Eier</span><i></i></div>
+  <div class="f"><span>Kontaktperson</span><i></i></div>
+  <div class="f"><span>Telefon</span><i></i></div>
+  <div class="f"><span>E-post</span><i></i></div>
+  <div class="f"><span>Satt opp</span><i></i></div>
+  <div class="f"><span>Merknad</span><i></i></div>
+  <div class="f"><span></span><i></i></div>
+  <div class="bot"><img src="qr.svg" alt=""><div><b>mzh.no</b><small>MeshCore i Norge. Les mer om nettet og hvordan du kan bidra.</small></div></div>
+</div></div></template>
+<script>
+const s=document.querySelector('.sheet'),t=document.getElementById('t');
+for(let i=0;i<4;i++)s.appendChild(t.content.cloneNode(true));
+</script>
+</body></html>

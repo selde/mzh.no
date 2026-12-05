@@ -23,7 +23,7 @@ with sync_playwright() as p:
     pg.screenshot(path=os.path.join(ROOT, 'delingsbilde', 'og.png'))
 
     # Flyere, A4 uten marger
-    for navn in ('grunneier-flyer', 'kommune-flyer'):
+    for navn in ('grunneier-flyer', 'kommune-flyer', 'repeater-merking'):
         pg = b.new_page()
         pg.goto(url('flyere', navn + '.html'))
         pg.wait_for_timeout(800)

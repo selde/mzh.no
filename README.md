@@ -13,7 +13,7 @@ Kildene til mzh.no. Siden bygges til ren statisk HTML av `build.py`, og Cloudfla
 - `fonts/` – fontene (Inter, JetBrains Mono, Space Grotesk), som ligger på mzh.no i stedet for hos Google.
 - `favicon.svg` – ikonet.
 - `delingsbilde/` – `og.html` er kilden til delingsbildet `og.png`.
-- `flyere/` – HTML-kildene og ferdige PDF-er for grunneier- og kommuneflyerne.
+- `flyere/` – HTML-kildene og ferdige PDF-er for grunneier- og kommuneflyerne, og malen for merking av repeatere.
 - `redirect/` – de tre små sidene som sender gamle pages.dev-adresser videre til mzh.no.
 - `lag-bilder.py` – lager delingsbildet og flyer-PDF-ene på nytt.
 
