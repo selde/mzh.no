@@ -1,6 +1,6 @@
 # mzh.no – kilde
 
-Kildene til mzh.no. Siden bygges til ren statisk HTML og lastes opp til Cloudflare Pages som zip.
+Kildene til mzh.no. Siden bygges til ren statisk HTML av `build.py`, og Cloudflare Pages bygger og publiserer automatisk hver gang noe pushes til `main`.
 
 ## Mapper
 
@@ -20,10 +20,18 @@ Kildene til mzh.no. Siden bygges til ren statisk HTML og lastes opp til Cloudfla
 ## Oppdatere siden
 
 1. Rediger filene i `sider/` (eller `build.py` for forsiden).
-2. Kjør `python3 build.py`.
-3. Zip *innholdet* av `out/`, ikke selve mappen, og last det opp til Cloudflare Pages-prosjektet for mzh.no.
+2. Test lokalt ved å kjøre `python3 build.py`. Resultatet havner i `out/`, som ikke ligger i Git.
+3. Commit og push til `main`. Cloudflare Pages bygger og publiserer siden i løpet av et par minutter.
+
+Vil du se endringer før de går ut, push til en egen gren. Cloudflare lager da en forhåndsvisning på en egen adresse, og endringen går ut på mzh.no først når grenen flettes inn i `main`.
 
 `build.py` trenger bare Python 3, ingen pakker.
+
+## Cloudflare Pages
+
+- Byggekommando: `python3 build.py`
+- Mappe som publiseres: `out`
+- Produksjonsgren: `main`
 
 ## Flyere og delingsbilde
 
