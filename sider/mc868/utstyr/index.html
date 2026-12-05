@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="nb"><head><meta charset="utf-8"><title>Utstyr</title></head>
+<body>
+<main>
+  <div class="kicker">MeshCore · Utstyr</div>
+  <h1>Utstyr</h1>
+  <p class="lead">Du trenger ikke mye for å komme i gang. Her er enheter som er mye brukt i Norge og som støttes av MeshCore. Lenkene går til produsentens egen side, der du finner oppdatert informasjon og pris.</p>
+
+  <h2>Før du kjøper</h2>
+  <ul class="steps">
+    <li><b>Velg 868 MHz.</b> Mange enheter selges også i en 915 MHz-versjon. Den er for USA og skal ikke brukes i Norge.</li>
+    <li><b>Sjekk at enheten støttes.</b> Finnes den i <a href="https://flasher.meshcore.io/">MeshCore Flasher</a>, kan du bruke den. Har du en Meshtastic-enhet fra før, kan den som regel flashes om til MeshCore.</li>
+    <li><b>nRF52 eller ESP32.</b> Enheter med nRF52 bruker mye mindre strøm, og er det beste valget på batteri og solcelle. ESP32 er ofte billigere, og fungerer fint der det er fast strøm.</li>
+  </ul>
+
+  <h2>Companion</h2>
+  <p>Din egen node, som du kobler til mobilen over Bluetooth.</p>
+  <div class="cards">
+    <a class="card" href="https://www.seeedstudio.com/SenseCAP-Card-Tracker-T1000-E-for-Meshtastic-p-5913.html"><b>SenseCAP T1000-E</b><span>Seeed · nRF52. På størrelse med et bankkort, vanntett og med batteri og GPS innebygd. Ingen skjerm, og intern antenne gir kortere rekkevidde enn en ekstern. Robust og enkel. Leveres normalt med Meshtastic, må flashes om.</span></a>
+    <a class="card" href="https://www.seeedstudio.com/Wio-Tracker-L1-Pro-for-Meshcore-p-6717.html"><b>Wio Tracker L1 Pro</b><span>Seeed · nRF52. Skjerm, batteri, GPS og ekstern antenne. Finnes ferdig flashet med MeshCore.</span></a>
+    <a class="card" href="https://heltec.org/project/wifi-lora-32-v4/"><b>Heltec WiFi LoRa 32 V4</b><span>Heltec · ESP32. Billig kort med skjerm, for deg som vil bygge selv. Trenger kasse og batteri.</span></a>
+  </div>
+
+  <h2>Repeater</h2>
+  <p>Står fast på et høyt punkt. Her teller lavt strømforbruk, god antenne og en kasse som tåler vær og vind.</p>
+  <div class="cards two">
+    <a class="card" href="https://www.seeedstudio.com/SenseCAP-Solar-Node-P1-Pro-for-Meshcore-p-6741.html"><b>SenseCAP Solar Node P1-Pro</b><span>Seeed · nRF52. Ferdig repeater med solcellepanel, batterier og brakett, levert med MeshCore. Det enkleste valget hvis du ikke vil bygge selv.</span></a>
+    <a class="card" href="https://store.rakwireless.com/products/wisblock-meshtastic-starter-kit"><b>RAK WisBlock (RAK4631)</b><span>RAKwireless · nRF52. Modulært system med svært lavt strømforbruk. Mye brukt i hjemmebygde solcellerepeatere.</span></a>
+    <a class="card" href="https://heltec.org/project/mesh-node-t114/"><b>Heltec Mesh Node T114</b><span>Heltec · nRF52. Lite og rimelig kort med inngang for solcelle og batteri.</span></a>
+    <a class="card" href="https://heltec.org/project/wifi-lora-32-v4/"><b>Heltec WiFi LoRa 32 V4</b><span>Heltec · ESP32. Greit valg der repeateren har fast strøm, for eksempel på et loft.</span></a>
+  </div>
+
+  <h2>Antenne</h2>
+  <p>Antennen betyr mer enn selve enheten. Antennene som følger med, er ofte små og middels gode, så bruk gjerne en antenne laget for 868 MHz. På en repeater er en glassfiberantenne med N-kontakt, montert høyt og fritt, et godt valg. Hold kabelen kort, for hver meter koster signal.</p>
+  <p>Husk effektgrensen på 500 mW e.r.p. i <a href="https://lovdata.no/forskrift/2012-01-19-77">fribruksforskriften</a>. En kraftig sender og en antenne med høy forsterkning kan til sammen gå over grensen. Heltec V4 kan sende med 28 dBm, så skru ned sendeeffekten hvis du bruker en antenne med forsterkning.</p>
+  <p>Planlegger du en repeater på solcelle, så husk at det er lite sol i Norge om vinteren, og at litiumbatterier ikke bør lades i kulde. Batteriet må holde gjennom mørketida.</p>
+
+  <h2>Hvor kjøpe</h2>
+  <div class="cards two">
+    <div class="card"><b>Produsentene</b><span>Seeed Studio, Heltec og RAKwireless selger direkte fra egne nettbutikker.</span>
+      <div class="links"><a href="https://www.seeedstudio.com/">Seeed Studio</a><a href="https://heltec.org/">Heltec</a><a href="https://store.rakwireless.com/">RAKwireless</a></div></div>
+    <div class="card"><b>Beredskapsutstyr.net</b><span>Norsk nettbutikk med egen kategori for MeshCore.</span>
+      <div class="links"><a href="https://www.beredskapsutstyr.net/produktkategori/kommunikasjon/meshcore/">MeshCore</a></div></div>
+    <div class="card"><b>AliExpress</b><span>Ofte billigst. Se etter produsentens offisielle butikk, og velg 868 MHz.</span>
+      <div class="links"><a href="https://www.aliexpress.com/">AliExpress</a></div></div>
+    <div class="card"><b>Finn.no</b><span>Brukte enheter. Meshtastic-enheter kan som regel flashes om til MeshCore.</span>
+      <div class="links"><a href="https://www.finn.no/">Finn.no</a></div></div>
+  </div>
+  <p class="note">Vi har ingen avtaler med produsenter eller butikker, og får ingenting for lenkene.</p>
+</main>
+</body></html>

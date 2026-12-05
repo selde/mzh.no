@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="nb">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vardenett – MeshCore-stamnett langs kysten</title>
+<meta name="description" content="Vardenett er en idé til et stamnett av MeshCore-repeatere på fjelltopper fra Lyefjell i Stavanger til Vassfjellet ved Trondheim.">
+<style>
+:root{--bg:#f7f6f2;--fg:#1d1f21;--muted:#5d6166;--line:#d9d6cc;--card:#fff;--accent:#c2410c}
+@media (prefers-color-scheme:dark){:root{--bg:#14161a;--fg:#e8e6e1;--muted:#9aa0a6;--line:#2c3036;--card:#1b1e23;--accent:#fb923c}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:760px;margin:0 auto;padding:48px 20px 64px}
+.kicker{color:var(--accent);font-weight:600;letter-spacing:.08em;text-transform:uppercase;font-size:13px}
+h1{font-size:clamp(32px,6vw,46px);line-height:1.1;margin:8px 0 16px}
+h2{font-size:22px;margin:44px 0 12px}
+p{margin:0 0 14px}
+.lead{font-size:19px;color:var(--muted)}
+a{color:var(--accent)}
+.btn{display:inline-block;background:var(--accent);color:var(--bg);text-decoration:none;font-weight:600;padding:10px 18px;border-radius:8px}
+.map{margin:0}
+.map img{width:100%;height:auto;border-radius:10px;border:1px solid var(--line);display:block}
+.ph{aspect-ratio:4/3;border:1px dashed var(--line);border-radius:10px;display:grid;place-items:center;color:var(--muted);background:var(--card)}
+.map figcaption{color:var(--muted);font-size:14px;margin-top:8px}
+.bots{display:grid;gap:12px}
+.bot{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 18px}
+.bot code{font-size:16px;font-weight:600;color:var(--accent)}
+.bot p{margin:4px 0 0;color:var(--muted)}
+.chain{list-style:none;margin:16px 0 0;padding:0;position:relative}
+.chain::before{content:"";position:absolute;left:9px;top:14px;bottom:14px;width:2px;background:var(--line)}
+.chain li{position:relative;padding:8px 0 8px 36px;display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px}
+.chain li::before{content:"";position:absolute;left:3px;top:15px;width:14px;height:14px;border-radius:50%;background:var(--bg);border:3px solid var(--muted)}
+.chain li.live::before{border-color:#16a34a;background:#16a34a}
+.chain li.plan::before{border-color:#ea580c}
+.chain .name{font-weight:600}.chain .area{color:var(--muted)}
+.badge{font-size:12px;font-weight:600;padding:2px 8px;border-radius:99px;border:1px solid currentColor;margin-left:auto;color:var(--muted)}
+.live .badge{color:#16a34a}.plan .badge{color:#ea580c}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:24px 0 8px}
+.fact{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+.fact b{display:block;font-size:26px;line-height:1.1}
+.fact span{color:var(--muted);font-size:14px}
+footer{margin-top:56px;padding-top:20px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+</style>
+</head>
+<body>
+<main>
+  <div class="kicker">MeshCore · Stamnett</div>
+  <h1>Vardenett</h1>
+  <p class="lead">Vardenett er en idé til et stamnett av MeshCore-repeatere på fjelltopper langs kysten, fra Lyefjell i Stavanger til Vassfjellet ved Trondheim. Det er ikke en konkret plan, men en kartlegging av hvilke topper som kan se hverandre og hva som er mulig å få til.</p>
+  <p class="lead">Nettet blir bare til hvis noen setter ut noder. Har du tilgang til en topp, en hytte eller et tak med god utsikt, trenger vi deg. MeshCore blir aldri bedre enn communityet som bygger det!</p>
+
+  <div class="facts">
+    <div class="fact"><b>12</b><span>fjelltopper i kjeden</span></div>
+    <div class="fact"><b>3</b><span>noder i drift</span></div>
+    <div class="fact"><b>4</b><span>fylker: Rogaland, Vestland, Møre og Romsdal, Trøndelag</span></div>
+  </div>
+
+  <h2>Innstillinger</h2>
+  <p>Anbefalte radioinnstillinger, regioner og oppsett av repeatere finner du hos MeshNO. Bruk dem, så snakker nodene dine med resten av nettet.</p>
+  <p><a class="btn" href="https://meshno.github.io/">Gå til MeshNO</a></p>
+
+
+  <h2>Kjeden</h2>
+  <p>Tolv fjelltopper med fri sikt fra topp til topp. Har du tilgang til en av toppene merket «Du kan bidra», ta kontakt.</p>
+  <ul class="chain">
+    <li class="live"><span class="name">Lyefjell</span><span class="area">Stavanger</span><span class="badge">I drift</span></li>
+    <li class="plan"><span class="name">Kattnakken</span><span class="area">Stord</span><span class="badge">Planlagt</span></li>
+    <li class="live"><span class="name">Rundemanen</span><span class="area">Bergen</span><span class="badge">I drift</span></li>
+    <li class="help"><span class="name">Brosviksåta</span><span class="area">Gulen</span><span class="badge">Du kan bidra</span></li>
+    <li class="help"><span class="name">Skredvarden</span><span class="area">Askvoll</span><span class="badge">Du kan bidra</span></li>
+    <li class="help"><span class="name">Steinfjellet</span><span class="area">Bremanger</span><span class="badge">Du kan bidra</span></li>
+    <li class="help"><span class="name">Vestkapp</span><span class="area">Stad</span><span class="badge">Du kan bidra</span></li>
+    <li class="help"><span class="name">Hellandshornet</span><span class="area">Haram</span><span class="badge">Du kan bidra</span></li>
+    <li class="help"><span class="name">Oppstadhornet</span><span class="area">Molde</span><span class="badge">Du kan bidra</span></li>
+    <li class="help"><span class="name">Freikollen</span><span class="area">Kristiansund</span><span class="badge">Du kan bidra</span></li>
+    <li class="help"><span class="name">Omnfjellet</span><span class="area">Orkland</span><span class="badge">Du kan bidra</span></li>
+    <li class="live"><span class="name">Vassfjellet</span><span class="area">Trondheim</span><span class="badge">I drift</span></li>
+  </ul>
+
+  <h2>Regionale nett</h2>
+  <p>Vardenett binder sammen regionale nett langs kysten:</p>
+  <div class="cards">
+    <a class="card" href="https://la8dka.steinsland.net/meshcore/"><b>Rogalandsnett</b><span>MeshCore i Rogaland.</span></a>
+    <a class="card" href="https://vestlandsnett.pages.dev/"><b>Vestlandsnett</b><span>MeshCore i Vestland fylke.</span></a>
+    <a class="card" href="https://hackheim.no/wiki/welcome/meshcore/"><b>MeshCore Trondheim</b><span>MeshCore i Trondheim, med repeater på taket til makerspacet Hackheim.</span></a>
+  </div>
+
+  <h2>Kart</h2>
+  <figure class="map">
+    <a href="vardenett_map.svg"><img src="vardenett_map.svg" alt="Kart over Vardenett"></a>
+    <figcaption>Mulige topper og linker i Vardenett.</figcaption>
+  </figure>
+
+  <footer>Del av <a href="https://mc868.pages.dev/">MeshCore i Norge</a>. Se også <a href="https://vestlandsnett.pages.dev/">Vestlandsnett</a>. Et frivillig amatørprosjekt · LB4OK</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="nb">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vestlandsnett – MeshCore i Vestland</title>
+<meta name="description" content="Vestlandsnett er MeshCore i Vestland fylke.">
+<style>
+:root{--bg:#f7f6f2;--fg:#1d1f21;--muted:#5d6166;--line:#d9d6cc;--card:#fff;--accent:#0e7490}
+@media (prefers-color-scheme:dark){:root{--bg:#14161a;--fg:#e8e6e1;--muted:#9aa0a6;--line:#2c3036;--card:#1b1e23;--accent:#22d3ee}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:760px;margin:0 auto;padding:48px 20px 64px}
+.kicker{color:var(--accent);font-weight:600;letter-spacing:.08em;text-transform:uppercase;font-size:13px}
+h1{font-size:clamp(32px,6vw,46px);line-height:1.1;margin:8px 0 16px}
+h2{font-size:22px;margin:44px 0 12px}
+p{margin:0 0 14px}
+.lead{font-size:19px;color:var(--muted)}
+a{color:var(--accent)}
+.btn{display:inline-block;background:var(--accent);color:var(--bg);text-decoration:none;font-weight:600;padding:10px 18px;border-radius:8px}
+.map{margin:0}
+.map img{width:100%;height:auto;border-radius:10px;border:1px solid var(--line);display:block}
+.ph{aspect-ratio:4/3;border:1px dashed var(--line);border-radius:10px;display:grid;place-items:center;color:var(--muted);background:var(--card)}
+.map figcaption{color:var(--muted);font-size:14px;margin-top:8px}
+.bots{display:grid;gap:12px}
+.bot{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 18px}
+.bot code{font-size:16px;font-weight:600;color:var(--accent)}
+.bot p{margin:4px 0 0;color:var(--muted)}
+.steps{margin:8px 0 0;padding-left:22px}
+.steps li{margin:0 0 8px}
+.steps code{font-size:15px}
+.bot .scope{font-size:14px;margin-top:6px}
+.bot .scope code{font-size:13px;font-weight:600;color:var(--muted)}
+.setup{display:grid;gap:12px;margin-top:20px}
+.setup-card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+.setup-card h3{margin:0 0 8px;font-size:17px}
+.setup-card p{margin:0 0 10px;color:var(--muted)}
+.setup-card .steps{margin:0;color:var(--muted)}
+.setup-card .steps b{color:var(--fg)}
+h3.sub{font-size:17px;margin:28px 0 8px}
+.bot .add{display:inline-block;margin-top:10px;font-size:14px;font-weight:600;text-decoration:none;border:1px solid var(--accent);border-radius:6px;padding:4px 10px}
+.bot .add:hover{background:var(--accent);color:var(--bg)}
+.note{color:var(--muted);font-size:15px;margin-top:14px}
+footer{margin-top:56px;padding-top:20px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+</style>
+</head>
+<body>
+<main>
+  <div class="kicker">MeshCore · Vestland</div>
+  <h1>Vestlandsnett</h1>
+  <p class="lead">Vestlandsnett er MeshCore i Vestland fylke. Alt henger ikke sammen foreløpig, men innstillingene bør være standardiserte fra start. Kanskje får vi alt til å henge sammen en dag!</p>
+  <p class="lead">Nettet blir bare til hvis noen setter ut noder. Har du tilgang til en topp, en hytte eller et tak med god utsikt, trenger vi deg. MeshCore blir aldri bedre enn communityet som bygger det!</p>
+
+  <h2>Kontakt og hjelp</h2>
+  <p>Har du spørsmål, trenger hjelp med oppsettet eller vurderer å sette ut en repeater? Ta kontakt i Facebook-gruppen <a href="https://www.facebook.com/groups/1503176401699246">Meshcore Vestland</a>. Der deler vi også erfaringer og planer for nettet.</p>
+  <p>Du kan bidra selv om du ikke har mulighet til å sette ut en node. Kjør eller gå rundt med companion-noden og MeshMapper-appen, så kartlegger du hvor nettet faktisk når.</p>
+
+  <h2>Oppsett</h2>
+  <p>Alle noder i Vestlandsnett settes opp etter den norske MeshNO-standarden. Konfiguratoren lager riktige innstillinger for deg ut fra hvor noden står.</p>
+  <p><a class="btn" href="https://meshno.github.io/">Gå til MeshNO</a></p>
+
+  <div class="setup">
+    <div class="setup-card">
+      <h3>Repeater</h3>
+      <p>Velg «Ny repeater» i MeshNO og sett en nål der repeateren står. Konfiguratoren regner ut radio, regioner, timing og path hash size ut fra stedet. Ikke sett disse for hånd.</p>
+      <ul class="steps">
+        <li><b>Firmware:</b> Flash med <a href="https://flasher.meshcore.io/">MeshCore Flasher</a> i Chrome eller Edge, og velg rollen Repeater. Bruk nyeste stabile versjon, minst 1.14, som kreves for 2 byte path hash.</li>
+        <li><b>Navn:</b> <code>NO-&lt;postnummer&gt; &lt;stedsnavn&gt;</code>, for eksempel <code>NO-5014 Rundemanen</code>.</li>
+        <li><b>Eierinfo:</b> Fyll inn kontaktinfo. Den er offentlig, så folk kan nå deg hvis repeateren skaper problemer.</li>
+        <li><b>Posisjon:</b> Nålen du setter i MeshNO blir repeaterens posisjon. Sjekk at posisjonen er slått på, så repeateren kommer på kartet og andre ser hvor den står.</li>
+        <li><b>Regioner:</b> Konfiguratoren legger inn regionene for stedet der repeateren står. Ta dem med, og ikke fjern noen. Legg heller til ekstra regioner der repeateren din kan være et bindeledd inn i en tilstøtende region. For eksempel kan <code>NO-5014 Rundemanen</code> gjerne ha med <code>no-4626</code> i tillegg, slik at den kan være bindeledd mellom sør og nord i Øygarden.</li>
+        <li><b>Admin-passord:</b> Sett et eget passord. Står standardpassordet igjen, kan hvem som helst innen rekkevidde endre innstillingene.</li>
+        <li><b>Etter endringer:</b> Send en advert når du har endret navn eller posisjon, ellers tar det lang tid før andre ser det.</li>
+        <li><b>Registrer den:</b> Gjør krav på repeateren i MeshMapper-appen og legg inn detaljene på <a href="https://portal.meshmapper.net/">portal.meshmapper.net</a>.</li>
+      </ul>
+    </div>
+    <div class="setup-card">
+      <h3>Klient (companion)</h3>
+      <p>Følg <a href="/kom-i-gang/">Kom i gang</a>. Guiden tar deg gjennom flashing, radioinnstillinger, path hash size, navn og kanaler, med de samme innstillingene som brukes her.</p>
+      <p>Det eneste som er spesielt for Vestland, er kanalene lenger ned på denne siden.</p>
+    </div>
+  </div>
+
+  <h3 class="sub">Om adverts</h3>
+  <p>Når du har satt opp en ny node, eller endret navn eller posisjon på en eksisterende, husk å sende ut et par flood adverts så snart som mulig. Det gjelder både repeatere og companions. Da blir enheten din, og endringene, kjent i resten av nettverket.</p>
+
+  <h3 class="sub">Om regioner</h3>
+  <p>Med regioner (region scope) holdes meldinger innenfor et område i stedet for å flomme over hele nettet. Dette er konfigurert i infrastrukturen, selv om den foreløpig også slipper igjennom trafikk uten region. Det anbefales på det sterkeste at du legger inn riktige regioner i henhold til MeshNO-konfiguratoren allerede nå, så er nodene dine klare for fremtiden.</p>
+
+  <h2>Bot-kanaler</h2>
+  <p>To kanaler med boter er åpne for alle i nettet. Trykk «Legg til i appen» på mobilen, så legges kanalen inn med riktig region.</p>
+  <div class="bots">
+    <div class="bot"><code>#test</code><p>Send <code>?</code> for tilgjengelige kommandoer.</p><p class="scope">Region: <code>no-vest</code> (Vestlandet)</p><a class="add" href="meshcore://channel/add?name=%23test&secret=9cd8fcf22a47333b591d96a2b848b73f&region_scope=no-vest">Legg til i appen</a></div>
+    <div class="bot"><code>#bot</code><p>Send <code>?</code> for tilgjengelige kommandoer.</p><p class="scope">Region: <code>no-vest</code> (Vestlandet)</p><a class="add" href="meshcore://channel/add?name=%23bot&secret=eb50a1bcb3e4e5d7bf69a57c9dada211&region_scope=no-vest">Legg til i appen</a></div>
+  </div>
+
+
+  <h2>Regionale og lokale kanaler</h2>
+  <p>I tillegg finnes det kanaler for fylket og for de enkelte kommunene. Trykk «Legg til i appen» for kanalene under. Bor du et annet sted, velger du «Companion» i MeshNO og setter en nål der du bor.</p>
+  <div class="bots">
+    <div class="bot"><code>#vestland</code><p>Kanal for hele Vestland fylke.</p><p class="scope">Region: <code>no-46</code></p><a class="add" href="meshcore://channel/add?name=%23vestland&secret=8807deb80918f6bc20cc74cae7fe5889&region_scope=no-46">Legg til i appen</a></div>
+    <div class="bot"><code>#bergen</code><p>Lokal kanal for Bergen og omegn.</p><p class="scope">Region: <code>no-bergen</code></p><a class="add" href="meshcore://channel/add?name=%23bergen&secret=1ca824b46cd39bf4059f2fdf2f2b51fd&region_scope=no-bergen">Legg til i appen</a></div>
+    <div class="bot"><code>#askoy</code><p>Lokal kanal for Askøy.</p><p class="scope">Region: <code>no-4627</code></p><a class="add" href="meshcore://channel/add?name=%23askoy&secret=1fc58c9154ff9c4024981a0220a2e711&region_scope=no-4627">Legg til i appen</a></div>
+    <div class="bot"><code>#oygarden</code><p>Lokal kanal for Øygarden.</p><p class="scope">Region: <code>no-4626</code></p><a class="add" href="meshcore://channel/add?name=%23oygarden&secret=c8ca64bd751fe697fe33cddf1583f4f0&region_scope=no-4626">Legg til i appen</a></div>
+    <div class="bot"><code>#kinn</code><p>Lokal kanal for Kinn, med Florø.</p><p class="scope">Region: <code>no-4602</code></p><a class="add" href="meshcore://channel/add?name=%23kinn&secret=3d4e2b64e7906eda38d813af2aa5476e&region_scope=no-4602">Legg til i appen</a></div>
+    <div class="bot"><code>#voss</code><p>Lokal kanal for Voss.</p><p class="scope">Region: <code>no-4621</code></p><a class="add" href="meshcore://channel/add?name=%23voss&secret=d50e212f7d3ad4d65387067c582a64de&region_scope=no-4621">Legg til i appen</a></div>
+  </div>
+  <p class="note">Merk: Hashtag-kanaler er åpne. Alle som kjenner kanalnavnet, kan lese det som skrives der. Bruk direktemeldinger til det som er privat.</p>
+
+  <h2>Kart</h2>
+  <figure class="map">
+    <a href="vestland_fingre.svg"><img src="vestland_fingre.svg" alt="Kart over Vestlandsnett"></a>
+    <figcaption>Eksisterende og mulige noder og linker i Vestlandsnett.</figcaption>
+  </figure>
+
+  <h2>Status og dekning</h2>
+  <p>Følg med på hvordan repeaterne har det, og se hvor nettet faktisk når.</p>
+  <div class="cards">
+    <a class="card" href="http://dashboard.glesvaer.no/public-dashboards/920e2e362e0f4d69a53b07dceb126834"><b>Dashboard for Vestlandsnett</b><span>Status og statistikk fra et utvalg repeatere.</span></a>
+    <a class="card" href="https://bgo.meshmapper.net/"><b>MeshMapper Bergen</b><span>Dekningskart for Bergensområdet, målt med MeshMapper fra bil og til fots.</span></a>
+  </div>
+  <p>Flere kart over nettet i hele landet finner du på <a href="/nettene/#kart">nettene</a>.</p>
+
+  <footer>Del av <a href="https://mc868.pages.dev/">MeshCore i Norge</a>. Se også <a href="https://vardenett.pages.dev/">Vardenett</a>. Et frivillig amatørprosjekt · LB4OK</footer>
+</main>
+</body>
+</html>

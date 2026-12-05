@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="nb">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MeshCore i Norge</title>
+<meta name="description" content="Samleside for MeshCore i Norge, med guide for å komme i gang, oppsett etter MeshNO, kontakter og nettene som bygges rundt i landet.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://mc868.pages.dev/">
+<meta property="og:title" content="MeshCore i Norge">
+<meta property="og:description" content="Samleside for MeshCore i Norge, med guide for å komme i gang, oppsett etter MeshNO, kontakter og nettene som bygges rundt i landet.">
+<meta property="og:locale" content="nb_NO">
+<style>
+:root{--bg:#f7f6f2;--fg:#1d1f21;--muted:#5d6166;--line:#d9d6cc;--card:#fff;--accent:#b91c1c}
+@media (prefers-color-scheme:dark){:root{--bg:#14161a;--fg:#e8e6e1;--muted:#9aa0a6;--line:#2c3036;--card:#1b1e23;--accent:#f87171}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:760px;margin:0 auto;padding:48px 20px 64px}
+.kicker{color:var(--accent);font-weight:600;letter-spacing:.08em;text-transform:uppercase;font-size:13px}
+h1{font-size:clamp(32px,6vw,46px);line-height:1.1;margin:8px 0 16px}
+h2{font-size:22px;margin:44px 0 12px}
+p{margin:0 0 14px}
+.lead{font-size:19px;color:var(--muted)}
+a{color:var(--accent)}
+.btn{display:inline-block;background:var(--accent);color:var(--bg);text-decoration:none;font-weight:600;padding:10px 18px;border-radius:8px}
+.cards{display:grid;gap:12px}
+.card{display:block;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 18px;text-decoration:none;color:var(--fg)}
+a.card:hover{border-color:var(--accent)}
+.card b{color:var(--accent);font-size:17px}
+.card span{display:block;color:var(--muted);font-size:15px;margin-top:2px}
+.card .tag{display:inline-block;font-size:12px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:1px 8px;margin-left:8px;vertical-align:2px}
+.links{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.links a{font-size:14px;font-weight:600;text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:3px 12px}
+.links a:hover{border-color:var(--accent)}
+.links a.todo{color:var(--muted);border-style:dashed}
+footer{margin-top:56px;padding-top:20px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+</style>
+</head>
+<body>
+<main>
+  <div class="kicker">MeshCore · Norge</div>
+  <h1>MeshCore i Norge</h1>
+  <p class="lead">En samleside for MeshCore-miljøet i Norge, med lenker til kontakter, stamnettsprosjekter og regionale nett.</p>
+
+  <h2>Oppsett</h2>
+  <p>Alle noder i Norge bør settes opp etter den norske MeshNO-standarden. Konfiguratoren lager riktige innstillinger for deg ut fra hvor noden står, så snakker nodene dine med resten av nettet.</p>
+  <p>Ny på MeshCore? Les <a href="kom-i-gang/"><b>Kom i gang med MeshCore</b></a>, en enkel guide fra ny enhet til første melding.</p>
+  <p><a class="btn" href="https://meshno.github.io/">Gå til MeshNO</a></p>
+
+  <h2>Kontakter</h2>
+  <p>Her møtes MeshCore-miljøet i Norge for spørsmål, hjelp og samarbeid.</p>
+  <div class="cards">
+    <a class="card" href="https://discord.gg/yKq3z8vMJk"><b>Discord</b><span>Chat, hjelp med oppsett og koordinering av nettet.</span></a>
+    <a class="card" href="https://www.facebook.com/groups/meshcorenorway"><b>Meshcore Norway</b><span>Facebook-gruppen for MeshCore i Norge.</span></a>
+  </div>
+
+  <h2>Stamnettsprosjekter</h2>
+  <p>Stamnett er lange linker mellom repeatere på fjelltopper som binder regionene sammen. Dette er prosjektene vi kjenner til.</p>
+  <div class="cards">
+    <a class="card" href="https://discord.com/channels/1463422057264971881/1570711794446766120"><b>Oslo–Trondheim</b><span>Stamnett mellom Oslo og Trondheim. Prosjektet er under arbeid og diskuteres på Discord.</span></a>
+    <a class="card" href="https://vardenett.pages.dev/"><b>Vardenett</b><span>Stamnett av repeatere på fjelltopper langs kysten, fra Lyefjell i Stavanger til Vassfjellet ved Trondheim.</span></a>
+    <!-- Kopier kortet over for flere stamnettsprosjekter -->
+  </div>
+
+  <h2 id="regionale-nett">Regionale nett</h2>
+  <p>De regionale nettene har egne sider med kart, kanaler og lokale tips.</p>
+  <div class="cards">
+    <a class="card" href="https://nrrl.no/grupper/buskerud/hallingdalsgruppa/"><b>Hallingdal og Hardangervidda</b><span>MeshCore i Hallingdal og på Hardangervidda, drevet av LA6I, Hallingdalsgruppa av NRRL.</span></a>
+    <a class="card" href="https://www.la1h.no/"><b>Harstad</b><span>MeshCore i Harstad, med LA1H, Harstadgruppen av NRRL.</span></a>
+    <a class="card" href="https://oslomesh.com/"><b>Oslo Mesh</b><span>MeshCore i Oslo, med 3D-kart for planlegging av repeatere og oversikt over aktive repeatere.</span></a>
+    <a class="card" href="https://la8dka.steinsland.net/meshcore/"><b>Rogalandsnett</b><span>MeshCore i Rogaland.</span></a>
+    <a class="card" href="https://www.la3t.no/meshcore/"><b>Tromsø</b><span>MeshCore i Tromsø, drevet av LA3T, Tromsøgruppen av NRRL.</span></a>
+    <a class="card" href="https://hackheim.no/wiki/welcome/meshcore/"><b>MeshCore Trondheim</b><span>MeshCore i Trondheim, med repeater på taket til makerspacet Hackheim.</span></a>
+    <a class="card" href="https://vestlandsnett.pages.dev/"><b>Vestlandsnett</b><span>MeshCore i Vestland fylke.</span></a>
+    <!-- Kopier et kort over for flere regionale nett -->
+  </div>
+
+  <p style="margin-top:20px">Kjenner du til et regionalt nett eller stamnett som mangler? Si fra på Discord eller Facebook, så legger vi det til.</p>
+
+  <footer>Et frivillig amatørprosjekt · LB4OK · <a href="https://lb4ok.no">lb4ok.no</a></footer>
+</main>
+</body>
+</html>
