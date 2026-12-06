@@ -1,67 +1,4 @@
-<!DOCTYPE html>
-<html lang="nb">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Kom i gang med MeshCore – MeshCore i Norge</title>
-<meta name="description" content="En enkel guide for å komme i gang med MeshCore i Norge: utstyr, flashing, oppsett etter MeshNO, kanaler og første melding.">
-<meta property="og:type" content="article">
-<meta property="og:url" content="https://mc868.pages.dev/kom-i-gang/">
-<meta property="og:title" content="Kom i gang med MeshCore">
-<meta property="og:description" content="En enkel guide for å komme i gang med MeshCore i Norge: utstyr, flashing, oppsett etter MeshNO, kanaler og første melding.">
-<meta property="og:locale" content="nb_NO">
-<style>
-:root{--bg:#f7f6f2;--fg:#1d1f21;--muted:#5d6166;--line:#d9d6cc;--card:#fff;--accent:#b91c1c}
-@media (prefers-color-scheme:dark){:root{--bg:#14161a;--fg:#e8e6e1;--muted:#9aa0a6;--line:#2c3036;--card:#1b1e23;--accent:#f87171}}
-*{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
-main{max-width:760px;margin:0 auto;padding:48px 20px 64px}
-.kicker{color:var(--accent);font-weight:600;letter-spacing:.08em;text-transform:uppercase;font-size:13px}
-h1{font-size:clamp(32px,6vw,46px);line-height:1.1;margin:8px 0 16px}
-h2{font-size:22px;margin:44px 0 12px}
-p{margin:0 0 14px}
-.lead{font-size:19px;color:var(--muted)}
-a{color:var(--accent)}
-.btn{display:inline-block;background:var(--accent);color:var(--bg);text-decoration:none;font-weight:600;padding:10px 18px;border-radius:8px}
-.cards{display:grid;gap:12px}
-.card{display:block;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 18px;text-decoration:none;color:var(--fg)}
-a.card:hover{border-color:var(--accent)}
-.card b{color:var(--accent);font-size:17px}
-.card span{display:block;color:var(--muted);font-size:15px;margin-top:2px}
-.card .tag{display:inline-block;font-size:12px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:1px 8px;margin-left:8px;vertical-align:2px}
-.links{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
-.links a{font-size:14px;font-weight:600;text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:3px 12px}
-.links a:hover{border-color:var(--accent)}
-.links a.todo{color:var(--muted);border-style:dashed}
-main ul{padding-left:22px;margin:0 0 14px}
-main ul li{margin-bottom:6px}
-.video{position:relative;aspect-ratio:16/9;border-radius:10px;overflow:hidden;border:1px solid var(--line);background:#000;margin-top:12px}
-.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
-.caption{color:var(--muted);font-size:14px;margin-top:8px}
-footer{margin-top:56px;padding-top:20px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
-
-.back{font-size:14px;text-decoration:none;font-weight:600}
-h3{font-size:18px;margin:28px 0 8px}
-ol.steps{padding-left:0;list-style:none;counter-reset:s;margin:16px 0 0}
-ol.steps>li{counter-increment:s;position:relative;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px 18px 16px 58px;margin-bottom:12px}
-ol.steps>li::before{content:counter(s);position:absolute;left:16px;top:15px;width:28px;height:28px;border-radius:50%;background:var(--accent);color:var(--bg);font-weight:700;display:grid;place-items:center;font-size:15px}
-ol.steps>li h3{margin:0 0 6px;font-size:17px}
-ol.steps>li p{margin:0 0 8px;color:var(--muted)}
-ol.steps>li p:last-child{margin-bottom:0}
-ol.steps b,ol.steps code{color:var(--fg)}
-.roles{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));margin-top:12px}
-.role{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
-.role b{display:block;color:var(--accent)}
-.role span{color:var(--muted);font-size:15px}
-.note{color:var(--muted);font-size:15px;border-left:3px solid var(--accent);padding:4px 0 4px 14px;margin:20px 0}
-code{font-size:15px}
-
-</style>
-</head>
-<body>
-<main>
-  <a class="back" href="../">← MeshCore i Norge</a>
-  <div class="kicker" style="margin-top:20px">MeshCore · Kom i gang</div>
+<div class="kicker">MeshCore · Kom i gang</div>
   <h1>Kom i gang med MeshCore</h1>
   <p class="lead">MeshCore lar deg sende meldinger over radio, uten mobilnett og internett. Denne guiden tar deg fra ny enhet til første melding, med innstillingene som brukes i Norge.</p>
 
@@ -87,7 +24,7 @@ code{font-size:15px}
     <div class="role"><b>Repeater</b><span>Står fast på et høyt punkt og sender meldinger videre. Det er repeaterne som bygger nettet.</span></div>
     <div class="role"><b>Room server</b><span>En slags oppslagstavle i nettet, der meldinger lagres for dem som kobler seg til senere.</span></div>
   </div>
-  <p style="margin-top:16px">For å komme i gang trenger du bare en companion. Resten av guiden handler om den.</p>
+  <p>For å komme i gang trenger du bare en companion. Resten av guiden handler om den.</p>
 
   <h2>Dette trenger du</h2>
   <p>En LoRa-enhet som støtter MeshCore, og en mobil med MeshCore-appen fra App Store eller Google Play. Velg en enhet for 868 MHz-båndet, ikke 915 MHz. På <a href="/utstyr/">utstyrssiden</a> finner du anbefalte enheter, antenner og hvor du kan kjøpe dem.</p>
@@ -140,8 +77,3 @@ code{font-size:15px}
   <p><b>Spør grunneieren.</b> De beste stedene er sjelden dine egne. Spør alltid grunneieren om lov før du monterer noe, og avtal hvordan du kommer til for vedlikehold. Ta gjerne med <a href="/grunneier-flyer.pdf">flyeren for grunneiere</a>. Den forklarer kort hva en repeater er, og har plass til kontaktinformasjonen din.</p>
   <p><b>Snakk med kommunen.</b> Kommunale bygg og høye punkter er ofte gode plasser, og kommunen kan også sette opp egne repeatere som en del av beredskapen. <a href="/kommune-flyer.pdf">Flyeren for kommuner</a> er laget for å ta med til beredskapskoordinatoren.</p>
   <p><b>Merk repeateren.</b> En repeater som står ute bør ha en etikett som forteller hva den er og hvem som eier den, slik at den som finner den, kan ta kontakt i stedet for å fjerne den. <a href="/repeater-merking.pdf">Malen for merking</a> har fire etiketter på et A4-ark, med plass til nodenavn, eier og kontaktinfo. Skriv ut på værbestandig etikettpapir, eller laminer den og fest den godt på boksen.</p>
-
-  <footer>Del av <a href="../">MeshCore i Norge</a>. Et frivillig amatørprosjekt · LB4OK</footer>
-</main>
-</body>
-</html>

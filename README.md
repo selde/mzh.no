@@ -1,64 +1,49 @@
-# mzh.no – kilde
+# mzh.no
 
-Kildene til mzh.no. Siden bygges til ren statisk HTML av `build.py`, og Cloudflare Pages bygger og publiserer automatisk hver gang noe pushes til `main`.
+Kildekoden til [mzh.no](https://mzh.no) – MeshCore i Norge.
 
-## Mapper
+Nettstedet er ren statisk HTML, bygget av et lite Python-skript uten avhengigheter. Cloudflare Pages bygger og publiserer automatisk ved hver push til `main`.
 
-- `sider/` – innholdet på hver side. Bare det som står inne i `<main>` blir brukt.
-  - `mc868/index.html` – forsiden. Kontakt-kortene og nettene hentes herfra. Selve forsiden (hero, «Hvorfor MeshCore?», «Bli med») står i `build.py`.
-  - `mc868/kom-i-gang/`, `mc868/utstyr/` – undersidene.
-  - `vardenett/`, `vestlandsnett/` – nettsidene, med kart.
-- `build.py` – setter sammen alt med felles header, meny, footer, temaknapp og metadata, og skriver resultatet til `out/`.
-- `site.css` – felles stil for alle sider, med lys og mørk modus.
-- `fonts/` – fontene (Inter, JetBrains Mono, Space Grotesk), som ligger på mzh.no i stedet for hos Google.
-- `favicon.svg` – ikonet.
-- `delingsbilde/` – `og.html` er kilden til delingsbildet `og.png`.
-- `flyere/` – HTML-kildene og ferdige PDF-er for grunneier- og kommuneflyerne, og malen for merking av repeatere.
-- `redirect/` – de tre små sidene som sender gamle pages.dev-adresser videre til mzh.no.
-- `lag-bilder.py` – lager delingsbildet og flyer-PDF-ene på nytt.
+## Struktur
 
-## Oppdatere siden
+| Mappe / fil | Innhold |
+|---|---|
+| `sider/` | Én mappe per side. `index.html` inneholder innholdet på siden. Andre filer i mappa, som kart, publiseres sammen med siden. |
+| `build.py` | Setter sammen sidene med felles header, meny, footer og metadata, og skriver resultatet til `out/`. Tittel, beskrivelse og aksentfarge for hver side står i lista `PAGES`. |
+| `site.css` | Felles stil, med lys og mørk modus. |
+| `fonts/` | Inter, JetBrains Mono og Space Grotesk. |
+| `trykksaker/` | Flyere og merkemal for repeatere: HTML-kilder og ferdige PDF-er. |
+| `delingsbilde/` | Kilden til bildet som vises når siden deles. |
+| `lag-bilder.py` | Lager PDF-ene og delingsbildet på nytt. |
 
-1. Rediger filene i `sider/` (eller `build.py` for forsiden).
-2. Test lokalt ved å kjøre `python3 build.py`. Resultatet havner i `out/`, som ikke ligger i Git.
-3. Commit og push til `main`. Cloudflare Pages bygger og publiserer siden i løpet av et par minutter.
+## Bygge lokalt
 
-Vil du se endringer før de går ut, push til en egen gren. Cloudflare lager da en forhåndsvisning på en egen adresse, og endringen går ut på mzh.no først når grenen flettes inn i `main`.
+```sh
+python3 build.py
+```
 
-`build.py` trenger bare Python 3, ingen pakker.
+Resultatet havner i `out/`. Krever bare Python 3.
 
-## Cloudflare Pages
+## Publisering
 
-- Byggekommando: `python3 build.py`
-- Mappe som publiseres: `out`
-- Produksjonsgren: `main`
+Push til `main` publiseres til mzh.no i løpet av et par minutter. Push til en annen gren gir en forhåndsvisning på en egen adresse, uten å endre den publiserte siden.
 
-## Foreslå endringer
+Cloudflare Pages er satt opp med byggekommando `python3 build.py` og publiseringsmappe `out`.
 
-Alle kan foreslå endringer på mzh.no, for eksempel et regionalt nett som mangler, en død lenke eller en skrivefeil.
+## Bidra
 
-**Enklest:** Si fra i [Discord](https://discord.gg/yKq3z8vMJk) eller i Facebook-gruppen [Meshcore Norway](https://www.facebook.com/groups/meshcorenorway).
+Forslag til endringer er velkomne, for eksempel et nett som mangler, en død lenke eller en skrivefeil.
 
-**Med GitHub:**
+- **Uten GitHub:** si fra på [Discord](https://discord.gg/yKq3z8vMJk) eller i Facebook-gruppen [Meshcore Norway](https://www.facebook.com/groups/meshcorenorway).
+- **Med GitHub:** fork repoet, gjør endringen og send en pull request. Enkle tekstendringer kan gjøres rett i nettleseren.
 
-1. Trykk **Fork** øverst på siden for å lage din egen kopi av repoet.
-2. Gjør endringen i filen. Enkle tekstendringer kan gjøres rett i nettleseren med blyant-ikonet.
-3. Send en **pull request** tilbake hit, med en kort beskrivelse av hva du har endret og hvorfor.
+Nye nett legges til som et kort i `sider/nettene/index.html`. Kopier et eksisterende kort.
 
-Endringen går ut på mzh.no når den er godkjent og flettet inn i `main`.
+## Trykksaker og delingsbilde
 
-Noen tips:
+Etter endringer i `trykksaker/*.html` eller `delingsbilde/og.html`:
 
-- Innholdet på hver side ligger i `sider/`. Det er bare det som står inne i `<main>` som brukes. Header, meny og footer legges på av `build.py`.
-- Nye nett legges til som et kort i `sider/mc868/index.html`, under «Regionale nett» eller «Stamnettsprosjekter». Kopier et eksisterende kort.
-- Test gjerne med `python3 build.py` og åpne filene i `out/` før du sender inn.
-
-## Flyere og delingsbilde
-
-Endrer du `flyere/*.html` eller `delingsbilde/og.html`, kjør `python3 lag-bilder.py` og så `python3 build.py`. Det krever Playwright (se toppen av `lag-bilder.py`).
-
-## Verdt å vite
-
-- Lenker til de gamle `*.pages.dev`-adressene i `sider/` skrives automatisk om til `/vardenett/`, `/vestlandsnett/` og `/` når siden bygges.
-- Stilarket får et versjonsnummer i adressen ut fra innholdet, så endringer i `site.css` slår igjennom med en gang hos alle.
-- Aksentfargen per side settes i `build.py`: rød for forsiden, oransje for Vardenett, turkis for Vestlandsnett.
+```sh
+pip install playwright && python -m playwright install chromium
+python3 lag-bilder.py
+```

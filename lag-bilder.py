@@ -1,4 +1,4 @@
-"""Lager flyer-PDF-ene og delingsbildet på nytt fra HTML-kildene.
+"""Lager PDF-ene i trykksaker/ og delingsbildet på nytt fra HTML-kildene.
 
 Krever Playwright:  pip install playwright  &&  python -m playwright install chromium
 Kjør:               python3 lag-bilder.py
@@ -22,12 +22,12 @@ with sync_playwright() as p:
     pg.wait_for_timeout(800)
     pg.screenshot(path=os.path.join(ROOT, 'delingsbilde', 'og.png'))
 
-    # Flyere, A4 uten marger
-    for navn in ('grunneier-flyer', 'kommune-flyer', 'repeater-merking'):
+    # Trykksaker, A4 uten marger
+    for navn in sorted(f[:-5] for f in os.listdir(os.path.join(ROOT, 'trykksaker')) if f.endswith('.html')):
         pg = b.new_page()
-        pg.goto(url('flyere', navn + '.html'))
+        pg.goto(url('trykksaker', navn + '.html'))
         pg.wait_for_timeout(800)
-        pg.pdf(path=os.path.join(ROOT, 'flyere', navn + '.pdf'), format='A4',
+        pg.pdf(path=os.path.join(ROOT, 'trykksaker', navn + '.pdf'), format='A4',
                print_background=True,
                margin={'top': '0', 'bottom': '0', 'left': '0', 'right': '0'})
 
