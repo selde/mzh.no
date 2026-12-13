@@ -14,7 +14,8 @@ Nettstedet er ren statisk HTML, bygget av et lite Python-skript uten avhengighet
 | `fonts/` | Inter, JetBrains Mono og Space Grotesk. |
 | `trykksaker/` | Flyere og merkemal for repeatere: HTML-kilder og ferdige PDF-er. |
 | `delingsbilde/` | Kilden til bildet som vises når siden deles. |
-| `lag-bilder.py` | Lager PDF-ene og delingsbildet på nytt. |
+| `favicon.svg` | Ikonet. `favicon.ico`, `apple-touch-icon.png` og `icon-192.png` lages fra det. |
+| `lag-bilder.py` | Lager PDF-ene, delingsbildet og ikonfilene på nytt. |
 
 ## Bygge lokalt
 

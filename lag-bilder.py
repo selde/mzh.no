@@ -31,5 +31,20 @@ with sync_playwright() as p:
                print_background=True,
                margin={'top': '0', 'bottom': '0', 'left': '0', 'right': '0'})
 
+    # Ikoner fra favicon.svg: favicon.ico (16/32/48), apple-touch-icon.png (180, uten runde hjørner) og icon-192.png
+    import io
+    from PIL import Image
+    svg = open(os.path.join(ROOT, 'favicon.svg'), encoding='utf-8').read()
+    def png(size, rund=True):
+        kilde = svg if rund else svg.replace('rx="7"', 'rx="0"')
+        pg = b.new_page(viewport={'width': size, 'height': size})
+        pg.set_content('<html><body style="margin:0;background:transparent">' + kilde.replace('<svg ', f'<svg width="{size}" height="{size}" ', 1) + '</body></html>')
+        data = pg.screenshot(omit_background=True)
+        pg.close()
+        return Image.open(io.BytesIO(data)).convert('RGBA')
+    png(48).save(os.path.join(ROOT, 'favicon.ico'), sizes=[(16, 16), (32, 32), (48, 48)])
+    png(180, rund=False).convert('RGB').save(os.path.join(ROOT, 'apple-touch-icon.png'))
+    png(192).save(os.path.join(ROOT, 'icon-192.png'))
+
     b.close()
 print('ferdig')

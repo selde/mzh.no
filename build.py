@@ -33,7 +33,10 @@ def page(path,title,desc,ogtitle,accent,body,cur='',footer_extra=''):
 <meta property="og:image:alt" content="mzh.no – MeshCore i Norge">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="{url}">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/icon-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta name="color-scheme" content="light dark">
 <script>try{{var t=localStorage.getItem('theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}}catch(e){{}}</script>
 <link rel="preload" href="/assets/fonts/i400.woff2" as="font" type="font/woff2" crossorigin>
@@ -77,7 +80,8 @@ for src,path,title,desc,ogtitle,accent,cur in PAGES:
 os.makedirs(f'{OUT}/assets',exist_ok=True)
 shutil.copy(os.path.join(ROOT,'site.css'),f'{OUT}/assets/site.css')
 shutil.copytree(os.path.join(ROOT,'fonts'),f'{OUT}/assets/fonts')
-shutil.copy(os.path.join(ROOT,'favicon.svg'),f'{OUT}/favicon.svg')
+for f in ('favicon.svg','favicon.ico','apple-touch-icon.png','icon-192.png'):
+    shutil.copy(os.path.join(ROOT,f),os.path.join(OUT,f))
 shutil.copy(os.path.join(ROOT,'delingsbilde','og.png'),f'{OUT}/og.png')
 for f in sorted(os.listdir(os.path.join(ROOT,'trykksaker'))):
     if f.endswith('.pdf'):
