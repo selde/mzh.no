@@ -12,6 +12,7 @@ def nav(cur):
     items=[('/utstyr/','utstyr'),('/kom-i-gang/','kom-i-gang'),('/nettene/','nettene'),('https://meshno.github.io/','meshno ↗')]
     return ''.join(f'<a href="{h}"{" aria-current=\"page\"" if t==cur else ""}>{t}</a>' for h,t in items)
 CSSV=hashlib.sha1(open(os.path.join(ROOT,'site.css'),'rb').read()).hexdigest()[:8]
+OGV=hashlib.sha1(open(os.path.join(ROOT,'delingsbilde','og.png'),'rb').read()).hexdigest()[:8]
 def page(path,title,desc,ogtitle,accent,body,cur='',footer_extra=''):
     url='https://mzh.no'+path
     doc=f'''<!DOCTYPE html>
@@ -27,11 +28,12 @@ def page(path,title,desc,ogtitle,accent,body,cur='',footer_extra=''):
 <meta property="og:description" content="{desc}">
 <meta property="og:locale" content="nb_NO">
 <meta property="og:site_name" content="mzh.no">
-<meta property="og:image" content="https://mzh.no/og.png">
+<meta property="og:image" content="https://mzh.no/og.png?v={OGV}">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="mzh.no – MeshCore i Norge">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://mzh.no/og.png?v={OGV}">
 <link rel="canonical" href="{url}">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
