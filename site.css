@@ -111,7 +111,6 @@ ol.steps b,ol.steps code{color:var(--text)}
 .chain li.plan::before{border-color:var(--accent)}
 .chain .name{font-weight:600}
 .chain .area{color:var(--muted)}
-.chain .plan-note{flex-basis:100%;font-size:14px;color:var(--muted)}
 .badge{font-family:var(--mono);font-size:12px;padding:2px 8px;border-radius:6px;border:1px solid currentColor;margin-left:auto;color:var(--muted)}
 .live .badge{color:var(--live)}.plan .badge{color:var(--accent)}
 
