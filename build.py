@@ -67,7 +67,8 @@ PAGES=[
     ('utstyr','/utstyr/','Utstyr for MeshCore – mzh.no','Anbefalt utstyr for MeshCore i Norge: companion, repeater, antenner og hvor du kan kjøpe.','Utstyr for MeshCore','red','utstyr'),
     ('kom-i-gang','/kom-i-gang/','Kom i gang med MeshCore – mzh.no','En enkel guide for å komme i gang med MeshCore i Norge: utstyr, flashing, oppsett etter MeshNO, kanaler og første melding.','Kom i gang med MeshCore','red','kom-i-gang'),
     ('vardenett','/vardenett/','Vardenett – mzh.no','Vardenett er en idé til et stamnett av MeshCore-repeatere på fjelltopper fra Lyefjell i Stavanger til Vassfjellet ved Trondheim.','Vardenett','orange',''),
-    ('vestlandsnett','/vestlandsnett/','Vestlandsnett – mzh.no','Vestlandsnett er MeshCore i Vestland fylke: oppsett, kanaler, bot-kanaler og kart.','Vestlandsnett','teal',''),
+    ('innlandet','/innlandet/','Innlandet – mzh.no','Innlandet er MeshCore i Innlandet fylke: kontakt, oppsett og regioner.','Innlandet','blue',''),
+    ('vestlandsnett','/vestlandsnett/','Vestlandsnett – mzh.no','Vestlandsnett er MeshCore i Vestland fylke: oppsett, kanaler, bot-kanaler og kart.','Vestlandsnett','blue',''),
 ]
 
 for src,path,title,desc,ogtitle,accent,cur in PAGES:

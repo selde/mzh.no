@@ -1,0 +1,54 @@
+<div class="kicker">MeshCore · Innlandet</div>
+  <h1>Innlandet</h1>
+  <p class="lead">Innlandet er MeshCore i Innlandet fylke. Nettet er i oppbygging, og innstillingene bør være standardiserte fra start, så alt kan henge sammen etter hvert.</p>
+  <p class="lead">Nettet blir bare til hvis noen setter ut noder. Har du tilgang til en topp, en hytte eller et tak med god utsikt, trenger vi deg. MeshCore blir aldri bedre enn communityet som bygger det!</p>
+
+  <h2>Kontakt og hjelp</h2>
+  <p>Har du spørsmål, trenger hjelp med oppsettet eller vurderer å sette ut en repeater? Ta kontakt i kanalen #innlandet på <a href="https://discord.gg/yKq3z8vMJk">Discord-serveren til MeshCore Norge</a>. Der deler vi også erfaringer og planer for nettet.</p>
+  <p>Du kan bidra selv om du ikke har mulighet til å sette ut en node. Kjør eller gå rundt med companion-noden og MeshMapper-appen, så kartlegger du hvor nettet faktisk når.</p>
+
+  <h2>Oppsett</h2>
+  <p>Alle noder i Innlandet settes opp etter den norske MeshNO-standarden. Konfiguratoren lager riktige innstillinger for deg ut fra hvor noden står.</p>
+  <p><a class="btn" href="https://meshno.github.io/">Gå til MeshNO</a></p>
+
+  <div class="setup">
+    <div class="setup-card">
+      <h3>Repeater</h3>
+      <p>Velg «Ny repeater» i MeshNO og sett en nål der repeateren står. Konfiguratoren regner ut radio, regioner, timing og path hash size ut fra stedet. Ikke sett disse for hånd.</p>
+      <ul class="steps">
+        <li><b>Firmware:</b> Flash med <a href="https://flasher.meshcore.io/">MeshCore Flasher</a> i Chrome eller Edge, og velg rollen Repeater. Bruk nyeste stabile versjon, minst 1.14, som kreves for 2 byte path hash.</li>
+        <li><b>Navn:</b> <code>NO-&lt;postnummer&gt; &lt;stedsnavn&gt;</code>, for eksempel <code>NO-2815 Gjøvik</code>.</li>
+        <li><b>Eierinfo:</b> Fyll inn kontaktinfo. Den er offentlig, så folk kan nå deg hvis repeateren skaper problemer.</li>
+        <li><b>Posisjon:</b> Nålen du setter i MeshNO blir repeaterens posisjon. Sjekk at posisjonen er slått på, så repeateren kommer på kartet og andre ser hvor den står.</li>
+        <li><b>Regioner:</b> Konfiguratoren legger inn regionene for stedet der repeateren står. Ta dem med, og ikke fjern noen. Legg heller til ekstra regioner der repeateren din kan være et bindeledd inn i en tilstøtende region.</li>
+        <li><b>Admin-passord:</b> Sett et eget passord. Står standardpassordet igjen, kan hvem som helst innen rekkevidde endre innstillingene.</li>
+        <li><b>Etter endringer:</b> Send en flood advert når du har endret navn eller posisjon, ellers tar det lang tid før andre ser det.</li>
+        <li><b>Registrer den:</b> Gjør krav på repeateren i MeshMapper-appen og legg inn detaljene på <a href="https://portal.meshmapper.net/">portal.meshmapper.net</a>.</li>
+      </ul>
+    </div>
+    <div class="setup-card">
+      <h3>Klient (companion)</h3>
+      <p>Følg <a href="/kom-i-gang/">Kom i gang</a>. Guiden tar deg gjennom flashing, radioinnstillinger, path hash size, navn og kanaler, med de samme innstillingene som brukes her.</p>
+      <p>Velg «Companion» i MeshNO og sett en nål der du bor, så får du riktige regioner for stedet.</p>
+    </div>
+  </div>
+
+  <h3 class="sub">Om adverts</h3>
+  <p>Når du har satt opp en ny node, eller endret navn eller posisjon på en eksisterende, husk å sende ut et par flood adverts så snart som mulig. Det gjelder både repeatere og companions. Da blir enheten din, og endringene, kjent i resten av nettverket.</p>
+
+  <h3 class="sub">Om regioner</h3>
+  <p>Med regioner (region scope) holdes meldinger innenfor et område i stedet for å flomme over hele nettet. MeshNO bruker disse nivåene i Innlandet:</p>
+  <ul>
+    <li><code>no-ost</code>: hele Østlandet</li>
+    <li><code>no-34</code>: Innlandet fylke</li>
+    <li><code>no-34xx</code>: den enkelte kommunen, for eksempel <code>no-3407</code> for Gjøvik</li>
+    <li><code>no-hamar</code>: Hamar-området</li>
+  </ul>
+  <p>Det anbefales på det sterkeste at du legger inn riktige regioner i henhold til MeshNO-konfiguratoren allerede nå, så er nodene dine klare for fremtiden.</p>
+
+  <h2>Status og dekning</h2>
+  <p>Se hvor nettet faktisk når.</p>
+  <div class="cards">
+    <a class="card" href="https://osl.meshmapper.net/"><b>MeshMapper</b><span>Dekningskart målt med MeshMapper fra bil og til fots.</span></a>
+  </div>
+  <p>Flere kart over nettet i hele landet finner du på <a href="/nettene/#kart">nettene</a>.</p>
