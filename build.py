@@ -84,7 +84,7 @@ for src,path,title,desc,ogtitle,accent,cur in PAGES:
 os.makedirs(f'{OUT}/assets',exist_ok=True)
 shutil.copy(os.path.join(ROOT,'site.css'),f'{OUT}/assets/site.css')
 shutil.copytree(os.path.join(ROOT,'fonts'),f'{OUT}/assets/fonts')
-for f in ('favicon.svg','favicon.ico','apple-touch-icon.png','icon-192.png'):
+for f in ('favicon.svg','favicon.ico','apple-touch-icon.png','icon-192.png','_redirects'):
     shutil.copy(os.path.join(ROOT,f),os.path.join(OUT,f))
 shutil.copy(os.path.join(ROOT,'delingsbilde','og.png'),f'{OUT}/og.png')
 for f in sorted(os.listdir(os.path.join(ROOT,'trykksaker'))):
