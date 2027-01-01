@@ -144,3 +144,15 @@ footer.site-footer .in{max-width:1040px;margin:0 auto;padding:24px;color:var(--m
 .cards .wide,.bots .wide{grid-column:1/-1}
 
 code{font-variant-ligatures:none}
+
+.tips .card svg{display:block;width:30px;height:30px;fill:none;stroke:var(--accent);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;margin-bottom:12px}
+.tips .card span a{color:var(--accent)}
+.illu{margin:28px 0 8px;display:grid;grid-template-columns:1fr 1fr;gap:20px}
+@media (max-width:720px){.illu{grid-template-columns:1fr;gap:8px}}
+.illu svg{width:100%;height:auto;display:block}
+.illu .ibg{fill:var(--surface);stroke:var(--line)}
+.illu .ion{fill:var(--accent)}
+.illu .ioff{fill:var(--node);opacity:.55}
+.illu .isrc{fill:var(--text)}
+.illu .ireg{fill:color-mix(in srgb,var(--accent) 12%,transparent);stroke:var(--accent);stroke-dasharray:5 4}
+.illu .itxt{fill:var(--muted);font:14px var(--body)}
