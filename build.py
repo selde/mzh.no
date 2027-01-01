@@ -62,7 +62,7 @@ def page(path,title,desc,ogtitle,accent,body,cur='',footer_extra=''):
     open(os.path.join(d,'index.html'),'w',encoding='utf-8').write(doc)
 # Sidene: kildemappe, adresse, tittel, beskrivelse, delingstittel, aksentfarge, aktiv menylenke
 PAGES=[
-    ('forside','/','MeshCore i Norge','MeshCore i Norge: et nett av repeatere bygget av frivillige. Kom i gang, finn utstyr og se nettene rundt i landet.','MeshCore i Norge','red',''),
+    ('forside','/','MeshCore i Norge','Meldinger over radio, uten mobilnett, internett eller abonnement. Kom i gang, finn utstyr og se de regionale nettene i Norge.','MeshCore i Norge','red',''),
     ('nettene','/nettene/','Nettene – mzh.no','Stamnettsprosjekter og regionale MeshCore-nett i Norge, med lenker til sider og kontakter.','MeshCore-nettene i Norge','red','nettene'),
     ('skikk-og-bruk','/skikk-og-bruk/','God skikk på nettet – mzh.no','Gode vaner for MeshCore i Norge: korte meldinger, riktige kanaler og regioner, boter i bot-kanaler og hensyn til nybegynnere.','God skikk på MeshCore-nettet','red',''),
     ('utstyr','/utstyr/','Utstyr for MeshCore – mzh.no','Anbefalt utstyr for MeshCore i Norge: companion, repeater, antenner og hvor du kan kjøpe.','Utstyr for MeshCore','red','utstyr'),
