@@ -64,6 +64,7 @@ def page(path,title,desc,ogtitle,accent,body,cur='',footer_extra=''):
 PAGES=[
     ('forside','/','MeshCore i Norge','MeshCore i Norge: et nett av repeatere bygget av frivillige. Kom i gang, finn utstyr og se nettene rundt i landet.','MeshCore i Norge','red',''),
     ('nettene','/nettene/','Nettene – mzh.no','Stamnettsprosjekter og regionale MeshCore-nett i Norge, med lenker til sider og kontakter.','MeshCore-nettene i Norge','red','nettene'),
+    ('skikk-og-bruk','/skikk-og-bruk/','God skikk på nettet – mzh.no','Gode vaner for MeshCore i Norge: korte meldinger, riktige kanaler og regioner, boter i bot-kanaler og hensyn til nybegynnere.','God skikk på MeshCore-nettet','red',''),
     ('utstyr','/utstyr/','Utstyr for MeshCore – mzh.no','Anbefalt utstyr for MeshCore i Norge: companion, repeater, antenner og hvor du kan kjøpe.','Utstyr for MeshCore','red','utstyr'),
     ('kom-i-gang','/kom-i-gang/','Kom i gang med MeshCore – mzh.no','En enkel guide for å komme i gang med MeshCore i Norge: utstyr, flashing, oppsett etter MeshNO, kanaler og første melding.','Kom i gang med MeshCore','red','kom-i-gang'),
     ('vardenett','/vardenett/','Vardenett – mzh.no','Vardenett er en idé til et stamnett av MeshCore-repeatere på fjelltopper fra Lyefjell i Stavanger til Vassfjellet ved Trondheim.','Vardenett','orange',''),

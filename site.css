@@ -142,3 +142,5 @@ footer.site-footer .in{max-width:1040px;margin:0 auto;padding:24px;color:var(--m
 .theme button:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
 @media (min-width:720px){.roles.two{grid-template-columns:1fr 1fr}}
 .cards .wide,.bots .wide{grid-column:1/-1}
+
+code{font-variant-ligatures:none}
