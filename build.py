@@ -86,6 +86,7 @@ shutil.copy(os.path.join(ROOT,'site.css'),f'{OUT}/assets/site.css')
 shutil.copytree(os.path.join(ROOT,'fonts'),f'{OUT}/assets/fonts')
 for f in ('favicon.svg','favicon.ico','apple-touch-icon.png','icon-192.png','_redirects'):
     shutil.copy(os.path.join(ROOT,f),os.path.join(OUT,f))
+shutil.copy(os.path.join(ROOT,'apple-touch-icon.png'),f'{OUT}/apple-touch-icon-precomposed.png')
 shutil.copy(os.path.join(ROOT,'delingsbilde','og.png'),f'{OUT}/og.png')
 for f in sorted(os.listdir(os.path.join(ROOT,'trykksaker'))):
     if f.endswith('.pdf'):
